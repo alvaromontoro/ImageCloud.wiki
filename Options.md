@@ -1,0 +1,10 @@
+The imageCLoud plug-in is highly customizable. You can provide different parameters:
+
+* **Width**: Number. It sets the width of the area where the image will be displayed. Default value: 600px.
+* **Height**: Number. It sets the height of the area where the image will be displayed. Default value: 400px.
+* **Color**: Color type. This is the border color for the images. Default value: #800000 (dark red).
+* **Link**: true|false. If sets to true, then the images will link to the page indicated in the title. Default value: false
+* **Speed**: Number. It indicated the speed of the effect; a lower value means a faster effect. Default value: 200.
+* **BorderSize**: Number. It is the size of the border in pixels. Default value: 6.
+* **BorderStyle**: Border-style type (solid|dotted|dashed|inset|...). Default value: "solid".
+* **BorderRadius**: Number. Makes the frame border round (similar to border-radius, doesn't work in all versions of IE). Default value: 0.

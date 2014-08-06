@@ -9,23 +9,23 @@ The imageCLoud plug-in is highly customizable. You can provide different paramet
 * **BorderStyle**: Border-style type (solid|dotted|dashed|inset|...). Default value: "solid".
 * **BorderRadius**: Number. Makes the frame border round (similar to border-radius, doesn't work in all versions of IE). Default value: 0.
 
-`<script type="text/javascript">
-    $(document).ready(function() {
-       $("#Div1").imageCloud({
-          width: 600,
-          height: 400,
-          color: '#aabb44',
-          link: true,
-          speed: 150,
-          borderSize: 3,
-          borderStyle: "groove",
-          borderRadius: 3
-       });
-    });
- </script>
+`<script type="text/javascript">`
+    `$(document).ready(function() {`
+       `$("#Div1").imageCloud({`
+          `width: 600,`
+          `height: 400,`
+          `color: '#aabb44',`
+          `link: true,`
+          `speed: 150,`
+          `borderSize: 3,`
+          `borderStyle: "groove",`
+          `borderRadius: 3`
+       `});`
+    `});`
+ `</script>`
 
- <div id="Div1">
-    <img src="..." width="..." height="..." title="http://www.alvaromontoro.com" />
-    <img src="..." width="..." height="..." title="http://www.muzaw.com" />
-    ...
- </div> `
+ `<div id="Div1">`
+    `<img src="..." width="..." height="..." title="http://www.alvaromontoro.com" />`
+    `<img src="..." width="..." height="..." title="http://www.muzaw.com" />`
+    `...`
+ `</div>`

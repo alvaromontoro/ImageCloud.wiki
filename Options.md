@@ -8,3 +8,24 @@ The imageCLoud plug-in is highly customizable. You can provide different paramet
 * **BorderSize**: Number. It is the size of the border in pixels. Default value: 6.
 * **BorderStyle**: Border-style type (solid|dotted|dashed|inset|...). Default value: "solid".
 * **BorderRadius**: Number. Makes the frame border round (similar to border-radius, doesn't work in all versions of IE). Default value: 0.
+
+`<script type="text/javascript">
+    $(document).ready(function() {
+       $("#Div1").imageCloud({
+          width: 600,
+          height: 400,
+          color: '#aabb44',
+          link: true,
+          speed: 150,
+          borderSize: 3,
+          borderStyle: "groove",
+          borderRadius: 3
+       });
+    });
+ </script>
+
+ <div id="Div1">
+    <img src="..." width="..." height="..." title="http://www.alvaromontoro.com" />
+    <img src="..." width="..." height="..." title="http://www.muzaw.com" />
+    ...
+ </div> `

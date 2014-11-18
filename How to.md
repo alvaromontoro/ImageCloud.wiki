@@ -24,3 +24,11 @@ Once that you have included the jQuery library and the imageCloud plug-in into y
 >**Important**: Notice how all the images have the `width` and `height` attributes defined. Webkit powered browsers (ie: Chrome and Safari) need those attributes set for imageCloud to work properly.
 
 You can [open an example on the plugin site by clicking here](http://www.alvaromontoro.com/jquery/imageCloud/demos/demo_simple.html). Reload the page and see how the pictures are placed in different locations every time the page loads, also the pictures will have different sizes and each time a different part will be displayed.
+
+There is a second way of starting the imageCloud plugin without adding the "imagecloud" class. It is by calling it directly on Javascript:
+
+````
+$("#myImageCloud").imageCloud();
+````
+
+You can see a list of the available modifiers and parameters in the Parameters section of this wiki.

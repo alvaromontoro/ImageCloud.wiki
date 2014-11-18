@@ -1,7 +1,9 @@
-ImageCloud is a jQuery plug-in based on Google's Doodle designed for the Christmas holidays on 2010. "Basically" it was a bunch of frames with images that, when you mouse over, grow to their real size:
+ImageCloud is a jQuery plug-in that creates an image gallery inspired by the Google's Doodle design for the Christmas holidays on 2010. The doodle consisted on a group of images and frames that, when placing the mouse over then, grew to their real size displaying the whole picture. It looked like this:
 
 ![Original Google Doodle 2010](http://alvaromontoro.com/jquery/imageCloud/upload/doodle.png)
 
-I saw it and I said to myself "Wow! This is pretty cool"... and it seems that I was not the only thinking that (You can watch videos on Youtube from people that liked it too). I also thought, it would be great to have something like that on my Web site, so I started looking for it online, but I didn't find anything online. So I decided to do it myself :)
+It was interactive too: each image would be a link to the different ways in which the holidays were celebrated in different parts of the world. I found the concept really interesting (and I was not the only one), so I decided to work on it and come up with my own version. As a programming challenge.
 
-ImageCloud, takes all the images within a DIV tag (it could be any other though) and creates random smaller frames that grow when the mouse goes over them, and shrink when the mouse goes out. This frames are randomly positioned so you get a different imageCloud every time that you reload the page!
+The result is this jQuery plug-in that I started developing in late December 2010, completed in January 2011, and rebumped in 2014 after (some needed) improvements to remove bugs, clean code, and add new functionalities that make it more useful than before.
+
+If you have any question/comment/suggestion, feel free to contact me at alvaromontoro@gmail.com or [visit my personal website](http://www.alvaromontoro.com) for other cool plug-ins. And if you decide to use imageCloud, please send me a link to your page! I'll be happy to see that it is useful and how it looks :)
